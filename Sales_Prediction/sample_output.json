@@ -1,0 +1,15 @@
+{
+  "model": "sales_prediction",
+  "status": "success",
+  "granularity": "daily",
+  "history_end": "2011-11-01",
+  "forecasts": [
+    {"date": "2011-11-02", "predicted_sales": 46549.75},
+    {"date": "2011-11-03", "predicted_sales": 55382.78},
+    {"date": "2011-11-04", "predicted_sales": 52327.61},
+    {"date": "2011-11-05", "predicted_sales": 1520.18},
+    {"date": "2011-11-06", "predicted_sales": 25964.99},
+    {"date": "2011-11-07", "predicted_sales": 65493.14},
+    {"date": "2011-11-08", "predicted_sales": 57499.99}
+  ]
+}

@@ -1,0 +1,5 @@
+# Tested on Python 3.13 (Google Colab)
+xgboost==3.4.1
+pandas==2.2.3
+numpy==2.4.6
+# scikit-learn==1.6.1   # only needed for training/evaluation in the notebook, not for predict.py
