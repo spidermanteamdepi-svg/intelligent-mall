@@ -1,0 +1,21 @@
+{
+  "input_size": [
+    96,
+    96
+  ],
+  "color_mode": "RGB",
+  "channels": 3,
+  "rescaling_inside_model": true,
+  "rescaling_layer": "Rescaling(1/255) as first model layer",
+  "pipeline_feeds": "raw uint8-range float32 pixels (0-255)",
+  "resize_method": "tf.image.resize bilinear (default)",
+  "inference_resize": "PIL Image.resize BILINEAR to (W,H)=(128,128)",
+  "augmentation_train_only": [
+    "horizontal_flip",
+    "brightness(max_delta=20.4/255)",
+    "random_zoom 1.0-1.15 + random_crop"
+  ],
+  "augmentation_note": "no hue shifts: fire color is the signal",
+  "batch_size": 32,
+  "seed": 42
+}

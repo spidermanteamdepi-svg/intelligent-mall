@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fire / Smoke / Safe — CNN Demo</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main class="container">
+    <h1>Indoor Fire / Smoke / Safe</h1>
+    <p class="sub">CNN image classifier — upload an image or paste an image URL.</p>
+
+    <div id="dropzone" class="dropzone">
+      <p>Drop an image here, click to browse, or paste an image URL below.</p>
+      <input id="file-input" type="file" accept="image/*" hidden>
+      <div class="preview" id="preview-wrap" hidden>
+        <img id="preview-img" alt="preview">
+      </div>
+    </div>
+
+    <div class="row">
+      <input id="url-input" type="url" placeholder="https://example.com/image.jpg">
+      <button id="url-btn" type="button">Use URL</button>
+    </div>
+
+    <label class="check">
+      <input id="windows-check" type="checkbox">
+      sliding-window fire localization (slower)
+    </label>
+
+    <button id="predict-btn" type="button" disabled>Predict</button>
+
+    <section id="result" hidden>
+      <h2 id="pred-label"></h2>
+      <div class="bars" id="bars"></div>
+      <p id="low-conf" class="warn" hidden>Low confidence — result may be unreliable.</p>
+      <div id="windows-out" hidden>
+        <h3>Fire region(s):</h3>
+        <ul id="det-list"></ul>
+        <pre id="win-stats"></pre>
+        <img id="annotated-img" alt="annotated">
+      </div>
+    </section>
+
+    <p id="status" class="status"></p>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

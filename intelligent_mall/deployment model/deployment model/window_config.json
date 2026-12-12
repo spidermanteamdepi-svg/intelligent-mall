@@ -1,0 +1,18 @@
+{
+  "edge_thr": 0.005,
+  "t_window": 0.8,
+  "min_box_conf": 0.97,
+  "sizes": [48, 64, 96],
+  "stride": 8,
+  "stride_frac": 0.25,
+  "batch_size": 32,
+  "chosen": {
+    "objective": "fire_img_recall - 0.5*(safe+smoke false-fire)",
+    "val_fire_recall": 0.8666666666666667,
+    "val_safe_fpr": 0.2,
+    "val_smoke_fpr": 0.13333333333333333
+  },
+  "n_per_class": 30,
+  "mean_time_all_windows_s": 9.925482861200969,
+  "note": "tuned on VALIDATION split only; test untouched"
+}

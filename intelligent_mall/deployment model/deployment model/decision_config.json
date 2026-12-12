@@ -1,0 +1,21 @@
+{
+  "fire_threshold": 0.2,
+  "fire_class_index": 0,
+  "temperature": 1.35,
+  "rule": "probs = softmax(log(p)/temperature); predict fire if p_fire >= fire_threshold else argmax(probs)",
+  "selection_mode": "fallback: fire recall>=0.90 infeasible; best recall w/ macro-F1 drop<=0.02",
+  "val_argmax_scaled": {
+    "accuracy": 0.8882907133243607,
+    "macro_f1": 0.8827784260695842,
+    "fire_recall": 0.7988165680473372,
+    "mcc": 0.8264589301548099
+  },
+  "val_thresholded_scaled": {
+    "accuracy": 0.895693135935397,
+    "macro_f1": 0.8922223309450551,
+    "fire_recall": 0.8875739644970414,
+    "mcc": 0.838779279853464
+  },
+  "n_val": 1486,
+  "calibrated_on": "validation split only (temperature + threshold)"
+}

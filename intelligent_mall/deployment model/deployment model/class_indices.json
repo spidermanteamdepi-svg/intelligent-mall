@@ -1,0 +1,18 @@
+{
+  "class_to_idx": {
+    "fire": 0,
+    "smoke": 1,
+    "safe": 2
+  },
+  "idx_to_class": [
+    "fire",
+    "smoke",
+    "safe"
+  ],
+  "metrics_decision": {
+    "balanced": false,
+    "ratio": 1.9014647137150467,
+    "headline_metrics": "macro-F1, per-class P/R, MCC, confusion matrix",
+    "class_weights": "computed from train split"
+  }
+}
