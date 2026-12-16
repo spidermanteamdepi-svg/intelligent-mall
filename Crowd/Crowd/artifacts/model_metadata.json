@@ -1,0 +1,73 @@
+{
+  "model_file": "footfall_xgboost.json",
+  "target": "n_pedestrians",
+  "target_transform": "log1p",
+  "base_date": "2019-04-02",
+  "temperature_fill": 11.0,
+  "categories": {
+    "streetname": [
+      "__unknown__",
+      "Kaiserstrasse",
+      "Schoenbornstrasse",
+      "Spiegelstrasse"
+    ],
+    "weather_condition": [
+      "__unknown__",
+      "clear-day",
+      "clear-night",
+      "cloudy",
+      "fog",
+      "partly-cloudy-day",
+      "partly-cloudy-night",
+      "rain",
+      "sleet",
+      "snow",
+      "wind"
+    ],
+    "incidents": [
+      "__unknown__",
+      "construction_site",
+      "laser_failure",
+      "no_incident"
+    ]
+  },
+  "feature_columns": [
+    "hour",
+    "weekday",
+    "day",
+    "month",
+    "year",
+    "day_of_year",
+    "week_of_year",
+    "days_since_start",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "weekday_sin",
+    "weekday_cos",
+    "year_sin",
+    "year_cos",
+    "temperature",
+    "temperature_missing",
+    "streetname_cat_0",
+    "streetname_cat_1",
+    "streetname_cat_2",
+    "streetname_cat_3",
+    "weather_condition_cat_0",
+    "weather_condition_cat_1",
+    "weather_condition_cat_2",
+    "weather_condition_cat_3",
+    "weather_condition_cat_4",
+    "weather_condition_cat_5",
+    "weather_condition_cat_6",
+    "weather_condition_cat_7",
+    "weather_condition_cat_8",
+    "weather_condition_cat_9",
+    "weather_condition_cat_10",
+    "incidents_cat_0",
+    "incidents_cat_1",
+    "incidents_cat_2",
+    "incidents_cat_3"
+  ],
+  "rounding": "nearest integer, clipped at zero"
+}

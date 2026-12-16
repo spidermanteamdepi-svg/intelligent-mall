@@ -1,0 +1,49 @@
+{
+  "dataset": "train.csv",
+  "target": "n_pedestrians",
+  "model": "XGBoost regression",
+  "target_transform": "log1p",
+  "validation_strategy": "chronological holdout; latest dates kept for validation",
+  "validation_fraction": 0.2,
+  "validation_start": "2023-08-14",
+  "validation_end": "2024-09-15",
+  "train_rows": 54096,
+  "validation_rows": 28725,
+  "distinct_dates": 1994,
+  "selected_model_metrics": {
+    "mae": 154.40321948307923,
+    "rmse": 320.15223297345625
+  },
+  "baseline_metrics": {
+    "mae": 156.98345941631436,
+    "rmse": 327.0315621478637
+  },
+  "selection_criterion": "lowest mean of MAE and RMSE, each normalized by weekly-baseline metric",
+  "candidate_metrics": {
+    "raw": {
+      "mae": 167.52967650729616,
+      "rmse": 297.0020837050054,
+      "balanced_score": 0.9876780152549196
+    },
+    "log1p": {
+      "mae": 154.40321948307923,
+      "rmse": 320.15223297345625,
+      "balanced_score": 0.9812639727887671
+    }
+  },
+  "best_iteration": 148,
+  "validation_metrics_by_station": {
+    "Kaiserstrasse": {
+      "mae": 134.120114718355,
+      "rmse": 243.9016530272323
+    },
+    "Schoenbornstrasse": {
+      "mae": 222.30609417245532,
+      "rmse": 463.11095174967926
+    },
+    "Spiegelstrasse": {
+      "mae": 106.78344955842738,
+      "rmse": 183.11905103991896
+    }
+  }
+}

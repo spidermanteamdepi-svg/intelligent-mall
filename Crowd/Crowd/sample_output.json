@@ -1,0 +1,11 @@
+{
+  "input": {
+    "date": "2024-09-16",
+    "hour": 12,
+    "streetname": "Schoenbornstrasse",
+    "temperature": 18,
+    "weather_condition": "partly-cloudy-day",
+    "incidents": "no_incident"
+  },
+  "predicted_n_pedestrians": 2599
+}
