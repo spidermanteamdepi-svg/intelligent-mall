@@ -1,0 +1,59 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #0f1420;
+  color: #e8ecf4;
+}
+.container { max-width: 720px; margin: 2rem auto; padding: 0 1rem; }
+h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+.sub { color: #9aa4b8; margin-top: 0; }
+
+.dropzone {
+  border: 2px dashed #3a4560;
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  color: #9aa4b8;
+  cursor: pointer;
+  transition: border-color .15s, background .15s;
+}
+.dropzone.over, .dropzone:hover { border-color: #4f8cff; background: #16203a; }
+.preview img { max-width: 100%; max-height: 320px; border-radius: 8px; margin-top: 1rem; }
+
+.row { display: flex; gap: .5rem; margin: 1rem 0; }
+.row input {
+  flex: 1; padding: .6rem .8rem; border-radius: 8px;
+  border: 1px solid #3a4560; background: #1a2236; color: #e8ecf4;
+}
+button {
+  padding: .6rem 1.2rem; border: 0; border-radius: 8px;
+  background: #4f8cff; color: #fff; font-weight: 600; cursor: pointer;
+}
+button:disabled { opacity: .5; cursor: default; }
+#predict-btn { width: 100%; margin-top: .5rem; }
+
+.check { display: block; margin: .75rem 0; color: #b9c2d4; }
+
+#result {
+  margin-top: 1.5rem; padding: 1rem;
+  background: #16203a; border-radius: 12px;
+}
+#pred-label { margin: 0 0 .75rem; font-size: 1.3rem; }
+.bar-row { display: flex; align-items: center; gap: .6rem; margin: .3rem 0; }
+.bar-label { width: 5.5rem; font-size: .85rem; color: #b9c2d4; }
+.bar-track { flex: 1; height: 10px; background: #0f1420; border-radius: 5px; overflow: hidden; }
+.bar-fill { height: 100%; background: #4f8cff; }
+.bar-val { width: 3.5rem; text-align: right; font-size: .85rem; }
+.warn { color: #ffb454; }
+
+#windows-out { margin-top: 1rem; border-top: 1px solid #2a3550; padding-top: .75rem; }
+#windows-out h3 { margin: .25rem 0 .5rem; font-size: 1rem; }
+#det-list { padding-left: 1.2rem; color: #b9c2d4; }
+#win-stats {
+  background: #0f1420; padding: .6rem; border-radius: 8px;
+  font-size: .75rem; color: #9aa4b8; overflow-x: auto;
+}
+#annotated-img { max-width: 100%; border-radius: 8px; margin-top: .75rem; }
+
+.status { color: #9aa4b8; min-height: 1.2em; margin-top: 1rem; }
