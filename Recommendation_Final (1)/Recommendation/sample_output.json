@@ -1,0 +1,78 @@
+{
+  "model": "recommendation",
+  "status": "success",
+  "n_orders_used": 5,
+  "k": 10,
+  "recommendations": [
+    {
+      "rank": 1,
+      "product_id": 47788,
+      "product_name": "Honeydew Melon",
+      "type": "buy_again",
+      "score": 1.0
+    },
+    {
+      "rank": 2,
+      "product_id": 1199,
+      "product_name": "YoTot Organic Raspberry Pear Yogurt",
+      "type": "buy_again",
+      "score": 0.8
+    },
+    {
+      "rank": 3,
+      "product_id": 7058,
+      "product_name": "Vidalia Onions",
+      "type": "buy_again",
+      "score": 0.8
+    },
+    {
+      "rank": 4,
+      "product_id": 15290,
+      "product_name": "Orange Bell Pepper",
+      "type": "buy_again",
+      "score": 0.8
+    },
+    {
+      "rank": 5,
+      "product_id": 27845,
+      "product_name": "Organic Whole Milk",
+      "type": "buy_again",
+      "score": 0.8
+    },
+    {
+      "rank": 6,
+      "product_id": 34358,
+      "product_name": "Garlic",
+      "type": "buy_again",
+      "score": 0.8
+    },
+    {
+      "rank": 7,
+      "product_id": 3999,
+      "product_name": "Bosc Pear",
+      "type": "buy_again",
+      "score": 0.6
+    },
+    {
+      "rank": 8,
+      "product_id": 16521,
+      "product_name": "Walnut Halves & Pieces",
+      "type": "buy_again",
+      "score": 0.6
+    },
+    {
+      "rank": 9,
+      "product_id": 21137,
+      "product_name": "Organic Strawberries",
+      "type": "discover",
+      "score": 8.169
+    },
+    {
+      "rank": 10,
+      "product_id": 21903,
+      "product_name": "Organic Baby Spinach",
+      "type": "discover",
+      "score": 7.3557
+    }
+  ]
+}

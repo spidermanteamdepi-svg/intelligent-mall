@@ -1,0 +1,7 @@
+{
+  "alpha": 0.5,
+  "top_neighbors": 50,
+  "n_items": 5000,
+  "default_k": 10,
+  "default_n_discover": 2
+}
