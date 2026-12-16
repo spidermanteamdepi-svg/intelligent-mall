@@ -1,0 +1,20 @@
+yelo dataset build report
+manifest rows: 9906
+matched to raw labels: 5405 (isfire=4254, kien=1151)
+images with >=1 fire box: 2203
+excluded (fire class, no fire box): 54
+
+per-class keep/drop:
+class  keep 
+fire   False      54
+       True     2199
+safe   True     4284
+smoke  True     3369
+dtype: int64
+
+split stats (after oversampling):
+train: 10198 images (4079 fire-boxed, 6119 background)
+val: 984 images (220 fire-boxed, 764 background)
+test: 987 images (221 fire-boxed, 766 background)
+
+class balance train: 4079 fire-boxed vs 6119 background
