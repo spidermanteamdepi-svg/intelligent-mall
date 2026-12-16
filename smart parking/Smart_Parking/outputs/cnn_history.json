@@ -1,0 +1,29 @@
+{
+  "accuracy": [
+    0.9327
+  ],
+  "loss": [
+    0.2106
+  ],
+  "precision": [
+    0.922
+  ],
+  "recall": [
+    0.9455
+  ],
+  "val_accuracy": [
+    0.7892
+  ],
+  "val_loss": [
+    0.46067
+  ],
+  "val_precision": [
+    0.9782
+  ],
+  "val_recall": [
+    0.5916
+  ],
+  "learning_rate": [
+    0.001
+  ]
+}

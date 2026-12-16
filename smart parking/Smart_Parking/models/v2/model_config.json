@@ -1,0 +1,71 @@
+{
+  "class_mapping": {
+    "Free": 0,
+    "Busy": 1
+  },
+  "image_size": [
+    224,
+    224
+  ],
+  "color_mode": "RGB",
+  "input_pixel_range": "0..255 float32",
+  "preprocessing": "embedded Rescaling(1/255); tf.image.resize antialias=True",
+  "decision_threshold_busy_probability": 0.18000000000000002,
+  "threshold_rationale": "All three validation targets were met; selected the threshold with highest Macro F1, then accuracy.",
+  "selected_architecture": "v2_residual_conv2d_cnn",
+  "model_version": "2.0.0",
+  "model_file": "smart_parking_v2_best.keras",
+  "architecture_note": "Compact residual CNN using oneDNN-friendly Conv2D blocks; trained from scratch.",
+  "training_configuration": {
+    "seed": 20261204,
+    "epochs_requested": 20,
+    "epochs_completed": 2,
+    "batch_size_by_epoch": [
+      64,
+      128
+    ],
+    "max_train_per_class_by_epoch": [
+      16000,
+      8000
+    ],
+    "sample_schedule_note": "Epoch 1 used 16,000/class and epoch 2 used 8,000/class from the fixed Train split. The following epoch exceeded practical CPU runtime without completing, so no incomplete-epoch metrics are included.",
+    "max_train_per_class": 8000,
+    "train_class_counts": {
+      "Free": 8000,
+      "Busy": 8000
+    },
+    "validation_cap_per_class": 2500,
+    "validation_class_counts": {
+      "Busy": 2500,
+      "Free": 2500
+    },
+    "validation_seed": 21042,
+    "loss": "BinaryCrossentropy",
+    "optimizer": "Adam",
+    "initial_learning_rate": 0.0003,
+    "augmentation_training_only": [
+      "horizontal flip",
+      "rotation 0.025",
+      "translation 0.04",
+      "zoom 0.07",
+      "contrast 0.12",
+      "brightness 0.10"
+    ],
+    "checkpoint_monitor": "val_loss",
+    "early_stopping_patience": 4,
+    "reduce_lr_patience": 2,
+    "device": {
+      "gpu": [],
+      "cpu_count": 8,
+      "ram_total_gb": 17.07,
+      "ram_available_gb": 6.96,
+      "tensorflow": "2.22.0-rc0",
+      "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]"
+    }
+  },
+  "mobilenet_v2": {
+    "attempted": false,
+    "reason": "No local ImageNet weights found; external weight download had already failed with network policy error WinError 10013."
+  },
+  "confidence_note": "Selected-class sigmoid score; not necessarily calibrated."
+}

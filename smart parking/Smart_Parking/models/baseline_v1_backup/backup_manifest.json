@@ -1,0 +1,26 @@
+{
+  "baseline_version": "V1",
+  "files": {
+    "model": {
+      "source": "C:\\Users\\alshy\\Downloads\\smart\\Smart_Parking\\models\\smart_parking_best.keras",
+      "backup": "C:\\Users\\alshy\\Downloads\\smart\\Smart_Parking\\models\\baseline_v1_backup\\smart_parking_best.keras",
+      "source_sha256": "a1f96034e6175428091113fcf10999c916835f69b5a5d7943168244d8ec18738",
+      "backup_sha256": "a1f96034e6175428091113fcf10999c916835f69b5a5d7943168244d8ec18738",
+      "identical": true
+    },
+    "config": {
+      "source": "C:\\Users\\alshy\\Downloads\\smart\\Smart_Parking\\models\\model_config.json",
+      "backup": "C:\\Users\\alshy\\Downloads\\smart\\Smart_Parking\\models\\baseline_v1_backup\\model_config.json",
+      "source_sha256": "944dff07bf34c4781ef77335b9640e18bb4f913222928c157aabb7c192a5f0a0",
+      "backup_sha256": "944dff07bf34c4781ef77335b9640e18bb4f913222928c157aabb7c192a5f0a0",
+      "identical": true
+    },
+    "predict": {
+      "source": "C:\\Users\\alshy\\Downloads\\smart\\Smart_Parking\\src\\predict.py",
+      "backup": "C:\\Users\\alshy\\Downloads\\smart\\Smart_Parking\\models\\baseline_v1_backup\\predict.py",
+      "source_sha256": "d4fdc532c1e054424244f942e58cc692e7c83522d46837001862705b0ba69cdd",
+      "backup_sha256": "d4fdc532c1e054424244f942e58cc692e7c83522d46837001862705b0ba69cdd",
+      "identical": true
+    }
+  }
+}

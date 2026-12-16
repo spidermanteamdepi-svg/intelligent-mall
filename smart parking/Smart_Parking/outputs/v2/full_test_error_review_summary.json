@@ -1,0 +1,7 @@
+{
+  "total_errors": 11517,
+  "false_busy_free_to_busy": 11287,
+  "false_free_busy_to_free": 230,
+  "threshold": 0.18,
+  "sampling": "20 most confident errors of each direction for visual review; not a statistical subsample"
+}

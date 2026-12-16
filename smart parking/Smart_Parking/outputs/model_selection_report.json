@@ -1,0 +1,28 @@
+{
+  "selected_model": "cnn",
+  "criterion": "Selected by validation Busy F1, overall accuracy, Busy recall, False Free rate, and validation loss, avoiding an all-Busy trivial classifier; test set not used for selection.",
+  "validation": {
+    "threshold": 0.022839179262518883,
+    "accuracy": 0.9178,
+    "precision_busy": 0.8705214615111742,
+    "recall_busy": 0.9816,
+    "f1_busy": 0.9227298364354203,
+    "false_free_count": 46,
+    "false_free_rate_busy": 0.0184,
+    "false_busy_count": 365,
+    "false_busy_rate_free": 0.146,
+    "confusion_matrix": [
+      [
+        2135,
+        365
+      ],
+      [
+        46,
+        2454
+      ]
+    ],
+    "samples": 5000
+  },
+  "threshold": 0.022839179262518883,
+  "threshold_rationale": "Highest Busy F1 among validation thresholds with at least 98% Busy recall and 75% overall accuracy."
+}

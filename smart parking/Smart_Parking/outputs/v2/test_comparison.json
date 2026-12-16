@@ -1,0 +1,157 @@
+{
+  "sample": {
+    "size": 15000,
+    "seed": 2026,
+    "batch_size": 128,
+    "sampling_method": "same deterministic stratified sample as outputs/quick_test_evaluation.json",
+    "class_counts": {
+      "Free": 10264,
+      "Busy": 4736
+    },
+    "test_set_class_counts": {
+      "Free": 70188,
+      "Busy": 32388
+    }
+  },
+  "baseline": {
+    "model_path": "C:\\Users\\alshy\\Downloads\\smart\\Smart_Parking\\models\\baseline_v1_backup\\smart_parking_best.keras",
+    "threshold": 0.022839179262518883,
+    "metrics": {
+      "threshold": 0.022839179262518883,
+      "accuracy": 0.8337333333333333,
+      "precision_busy": 0.6632207338380897,
+      "recall_busy": 0.9617820945945946,
+      "f1_busy": 0.7850741123750431,
+      "macro_f1": 0.8247505808667996,
+      "weighted_f1": 0.8393726820549617,
+      "roc_auc": 0.9001347224654264,
+      "pr_auc_average_precision": 0.710679367362707,
+      "false_free_rate": 0.03821790540540541,
+      "false_busy_rate": 0.22535074045206546,
+      "confusion_matrix": {
+        "labels_order": [
+          "Free",
+          "Busy"
+        ],
+        "rows_actual_columns_predicted": [
+          [
+            7951,
+            2313
+          ],
+          [
+            181,
+            4555
+          ]
+        ],
+        "tn_free_as_free": 7951,
+        "fp_free_as_busy": 2313,
+        "fn_busy_as_free": 181,
+        "tp_busy_as_busy": 4555
+      },
+      "per_class": {
+        "Free": {
+          "precision": 0.9777422528283325,
+          "recall": 0.7746492595479345,
+          "f1-score": 0.8644270493585562,
+          "support": 10264.0
+        },
+        "Busy": {
+          "precision": 0.6632207338380897,
+          "recall": 0.9617820945945946,
+          "f1-score": 0.7850741123750431,
+          "support": 4736.0
+        }
+      }
+    },
+    "inference_seconds": 167.0546319999994,
+    "images_per_second": 89.79098526283339
+  },
+  "v2": {
+    "model_path": "C:\\Users\\alshy\\Downloads\\smart\\Smart_Parking\\models\\v2\\smart_parking_v2_best.keras",
+    "threshold": 0.18000000000000002,
+    "threshold_source": "Validation-only threshold selection in outputs/v2/validation_results.json",
+    "metrics": {
+      "threshold": 0.18000000000000002,
+      "accuracy": 0.8827333333333334,
+      "precision_busy": 0.7320342946219798,
+      "recall_busy": 0.9915540540540541,
+      "f1_busy": 0.8422562998834185,
+      "macro_f1": 0.8744678496605273,
+      "weighted_f1": 0.8863388794717177,
+      "roc_auc": 0.9389209950219607,
+      "pr_auc_average_precision": 0.8452810312874428,
+      "false_free_rate": 0.008445945945945946,
+      "false_busy_rate": 0.16747856586126267,
+      "confusion_matrix": {
+        "labels_order": [
+          "Free",
+          "Busy"
+        ],
+        "rows_actual_columns_predicted": [
+          [
+            8545,
+            1719
+          ],
+          [
+            40,
+            4696
+          ]
+        ],
+        "tn_free_as_free": 8545,
+        "fp_free_as_busy": 1719,
+        "fn_busy_as_free": 40,
+        "tp_busy_as_busy": 4696
+      },
+      "per_class": {
+        "Free": {
+          "precision": 0.9953407105416424,
+          "recall": 0.8325214341387374,
+          "f1-score": 0.906679399437636,
+          "support": 10264.0
+        },
+        "Busy": {
+          "precision": 0.7320342946219798,
+          "recall": 0.9915540540540541,
+          "f1-score": 0.8422562998834185,
+          "support": 4736.0
+        }
+      }
+    },
+    "inference_seconds": 30.86625880000065,
+    "images_per_second": 485.9675445992076
+  },
+  "reproduction_of_previous_baseline_evaluation": {
+    "matches_saved_metrics": true,
+    "recomputed": {
+      "accuracy": 0.8337333333333333,
+      "false_free_rate": 0.03821790540540541,
+      "false_busy_rate": 0.22535074045206546,
+      "confusion_matrix": [
+        [
+          7951,
+          2313
+        ],
+        [
+          181,
+          4555
+        ]
+      ]
+    },
+    "previous": {
+      "accuracy": 0.8337333333333333,
+      "false_free_rate": 0.03821790540540541,
+      "false_busy_rate": 0.22535074045206546
+    }
+  },
+  "model_hashes_before_evaluation": {
+    "baseline_model": "a1f96034e6175428091113fcf10999c916835f69b5a5d7943168244d8ec18738",
+    "v2_model": "7e4e85891132c232c04bdc5d2f0e443036acc80c4098e1e8e11d2fed3b0bccf9"
+  },
+  "model_hashes_after_evaluation": {
+    "baseline_model": "a1f96034e6175428091113fcf10999c916835f69b5a5d7943168244d8ec18738",
+    "v2_model": "7e4e85891132c232c04bdc5d2f0e443036acc80c4098e1e8e11d2fed3b0bccf9"
+  },
+  "models_unchanged_during_evaluation": true,
+  "full_test_set_evaluated": false,
+  "evaluation_seconds_total": 205.5849567999976
+}

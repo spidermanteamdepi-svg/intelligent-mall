@@ -1,0 +1,17 @@
+{
+  "train_samples": 16000,
+  "train_class_counts": {
+    "Free": 8000,
+    "Busy": 8000
+  },
+  "validation_samples": 5000,
+  "validation_class_counts": {
+    "Busy": 2500,
+    "Free": 2500
+  },
+  "max_train_per_class_by_epoch": [
+    16000,
+    8000
+  ],
+  "fixed_split_source": "dataset/metadata/train_split.csv and validation_split.csv"
+}

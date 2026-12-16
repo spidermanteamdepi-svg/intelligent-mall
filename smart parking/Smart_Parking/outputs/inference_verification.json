@@ -1,0 +1,64 @@
+{
+  "fresh_process": true,
+  "samples": 5,
+  "correct": 5,
+  "json_serialization": "passed",
+  "error_handling": "missing and unreadable image checks passed",
+  "results": [
+    {
+      "actual": "Busy",
+      "prediction": {
+        "parking_space_id": "VERIFY-0",
+        "status": "Busy",
+        "confidence": 0.918203592300415,
+        "available": false
+      },
+      "correct": true,
+      "image_path": "C:\\Users\\alshy\\Downloads\\smart\\Smart_Parking\\dataset\\processed\\Busy\\2013-03-15_15_55_11_jpg.rf.5a87e199edd3c715cfed531360d087ed_ann163402.jpg"
+    },
+    {
+      "actual": "Free",
+      "prediction": {
+        "parking_space_id": "VERIFY-1249",
+        "status": "Free",
+        "confidence": 0.9987611991818994,
+        "available": true
+      },
+      "correct": true,
+      "image_path": "C:\\Users\\alshy\\Downloads\\smart\\Smart_Parking\\dataset\\processed\\Free\\2012-10-30_14_17_16_jpg.rf.7d02e74fde83ea51acb4fc8241a2f1d3_ann34303.jpg"
+    },
+    {
+      "actual": "Busy",
+      "prediction": {
+        "parking_space_id": "VERIFY-2499",
+        "status": "Busy",
+        "confidence": 0.6196291446685791,
+        "available": false
+      },
+      "correct": true,
+      "image_path": "C:\\Users\\alshy\\Downloads\\smart\\Smart_Parking\\dataset\\processed\\Busy\\2013-03-15_14_40_10_jpg.rf.bdb1ac302acf9401fe5a531411650ad4_ann50002.jpg"
+    },
+    {
+      "actual": "Busy",
+      "prediction": {
+        "parking_space_id": "VERIFY-3749",
+        "status": "Busy",
+        "confidence": 0.9573917388916016,
+        "available": false
+      },
+      "correct": true,
+      "image_path": "C:\\Users\\alshy\\Downloads\\smart\\Smart_Parking\\dataset\\processed\\Busy\\2013-03-15_14_30_10_jpg.rf.b2f585fb81ec49d1dac32bab66ab34f7_ann50524.jpg"
+    },
+    {
+      "actual": "Busy",
+      "prediction": {
+        "parking_space_id": "VERIFY-4999",
+        "status": "Busy",
+        "confidence": 0.1692648082971573,
+        "available": false
+      },
+      "correct": true,
+      "image_path": "C:\\Users\\alshy\\Downloads\\smart\\Smart_Parking\\dataset\\processed\\Busy\\2012-09-14_09_51_12_jpg.rf.9e6d5d739c39462fef261fb2708ed9eb_ann34256.jpg"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "class_mapping": {
+    "Free": 0,
+    "Busy": 1
+  },
+  "image_size": [
+    224,
+    224
+  ],
+  "color_mode": "RGB",
+  "input_pixel_range": "0..255 float32",
+  "preprocessing": "embedded in model: CNN Rescaling(1/255); MobileNetV2 Rescaling(1/127.5, offset=-1)",
+  "decision_threshold_busy_probability": 0.022839179262518883,
+  "threshold_rationale": "Highest Busy F1 among validation thresholds with at least 98% Busy recall and 75% overall accuracy.",
+  "selected_architecture": "cnn",
+  "model_version": "1.0.0",
+  "mobilenet_v2_initialization": "Random initialization; ImageNet weight download blocked by network policy",
+  "training_configuration": {
+    "seed": 42,
+    "epochs_max": 1,
+    "cnn_epochs_completed": 1,
+    "mobilenet_v2_epochs_completed": 1,
+    "batch_size": 32,
+    "train_limit_per_class": 8000,
+    "validation_limit_per_class": 2500,
+    "test_limit_per_class": 2500,
+    "augmentation": [
+      "horizontal flip",
+      "small rotation",
+      "zoom",
+      "contrast"
+    ],
+    "device": {
+      "gpu": [],
+      "cpu_count": 8,
+      "ram_total_gb": 17.07,
+      "ram_available_gb_at_start": 7.16,
+      "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+      "tensorflow": "2.22.0-rc0"
+    }
+  },
+  "dependencies": {
+    "tensorflow": "2.22.0-rc0",
+    "numpy": "2.5.4"
+  },
+  "model_file": "smart_parking_best.keras",
+  "confidence_note": "Selected-class sigmoid score; not necessarily calibrated."
+}

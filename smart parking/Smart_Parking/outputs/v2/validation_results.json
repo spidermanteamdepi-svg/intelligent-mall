@@ -1,0 +1,45 @@
+{
+  "threshold_selection": "All three validation targets were met; selected the threshold with highest Macro F1, then accuracy.",
+  "selected_validation_metrics": {
+    "threshold": 0.18000000000000002,
+    "accuracy": 0.993,
+    "precision_busy": 0.9916234543278819,
+    "recall_busy": 0.9944,
+    "f1_busy": 0.9930097862991811,
+    "f1_free": 0.9929901862607652,
+    "macro_f1": 0.9929999862799732,
+    "false_free_rate": 0.0056,
+    "false_busy_rate": 0.0084,
+    "confusion_matrix": [
+      [
+        2479,
+        21
+      ],
+      [
+        14,
+        2486
+      ]
+    ],
+    "counts": {
+      "free": 2500,
+      "busy": 2500,
+      "tn": 2479,
+      "fp": 21,
+      "fn": 14,
+      "tp": 2486
+    }
+  },
+  "targets": {
+    "busy_recall_at_least": 0.97,
+    "false_busy_rate_below": 0.1,
+    "false_free_rate_below": 0.03
+  },
+  "all_targets_met": true,
+  "validation_samples": 5000,
+  "validation_class_counts": {
+    "Busy": 2500,
+    "Free": 2500
+  },
+  "validation_sample_seed": 21042,
+  "threshold_candidates": 5196
+}

@@ -1,0 +1,155 @@
+{
+  "model": "C:\\Users\\alshy\\Downloads\\smart\\Smart_Parking\\models\\smart_parking_best.keras",
+  "model_sha256_before": "a1f96034e6175428091113fcf10999c916835f69b5a5d7943168244d8ec18738",
+  "model_sha256_after": "a1f96034e6175428091113fcf10999c916835f69b5a5d7943168244d8ec18738",
+  "selected_architecture": "cnn",
+  "threshold_busy_probability": 0.022839179262518883,
+  "threshold_tuned_on_test": false,
+  "sampling": {
+    "method": "stratified random sampling without replacement by class",
+    "seed": 2026,
+    "sample_size": 15000,
+    "batch_size": 64,
+    "missing_crops": 0
+  },
+  "class_distribution": {
+    "original_test_set": {
+      "total": 102576,
+      "Free": 70188,
+      "Busy": 32388,
+      "Free_fraction": 0.6842536265793168,
+      "Busy_fraction": 0.3157463734206832
+    },
+    "sample": {
+      "total": 15000,
+      "Free": 10264,
+      "Busy": 4736,
+      "Free_fraction": 0.6842666666666667,
+      "Busy_fraction": 0.3157333333333333
+    }
+  },
+  "metrics": {
+    "accuracy": 0.8337333333333333,
+    "precision": 0.6632207338380897,
+    "recall": 0.9617820945945946,
+    "f1_score": 0.7850741123750431,
+    "macro_f1": 0.8247505808667996,
+    "weighted_f1": 0.8393726820549617,
+    "roc_auc": 0.9001347224654264,
+    "per_class": {
+      "Free": {
+        "precision": 0.9777422528283325,
+        "recall": 0.7746492595479345,
+        "f1-score": 0.8644270493585562,
+        "support": 10264.0
+      },
+      "Busy": {
+        "precision": 0.6632207338380897,
+        "recall": 0.9617820945945946,
+        "f1-score": 0.7850741123750431,
+        "support": 4736.0
+      }
+    },
+    "confusion_matrix": {
+      "labels_order": [
+        "Free",
+        "Busy"
+      ],
+      "rows_actual_columns_predicted": [
+        [
+          7951,
+          2313
+        ],
+        [
+          181,
+          4555
+        ]
+      ],
+      "tn_free_as_free": 7951,
+      "fp_free_as_busy": 2313,
+      "fn_busy_as_free": 181,
+      "tp_busy_as_busy": 4555
+    },
+    "false_free_rate": 0.03821790540540541,
+    "false_busy_rate": 0.22535074045206546
+  },
+  "previous_balanced_test_evaluation": {
+    "sample_count": 5000,
+    "class_distribution": {
+      "Free": 2500,
+      "Busy": 2500
+    },
+    "accuracy": 0.8642,
+    "precision": 0.804209822920147,
+    "recall": 0.9628,
+    "f1_score": 0.8763881303477152,
+    "macro_f1": 0.8628667964807136,
+    "weighted_f1": 0.8628667964807136,
+    "roc_auc": 0.90265904,
+    "false_free_rate": 0.0372,
+    "false_busy_rate": 0.2344,
+    "confusion_matrix": [
+      [
+        1914,
+        586
+      ],
+      [
+        93,
+        2407
+      ]
+    ]
+  },
+  "comparison": {
+    "accuracy": {
+      "previous_balanced_5000": 0.8642,
+      "new_stratified_15000": 0.8337333333333333,
+      "difference_percentage_points": -3.046666666666664
+    },
+    "precision": {
+      "previous_balanced_5000": 0.804209822920147,
+      "new_stratified_15000": 0.6632207338380897,
+      "difference_percentage_points": -14.098908908205733
+    },
+    "recall": {
+      "previous_balanced_5000": 0.9628,
+      "new_stratified_15000": 0.9617820945945946,
+      "difference_percentage_points": -0.10179054054053616
+    },
+    "f1_score": {
+      "previous_balanced_5000": 0.8763881303477152,
+      "new_stratified_15000": 0.7850741123750431,
+      "difference_percentage_points": -9.131401797267213
+    },
+    "macro_f1": {
+      "previous_balanced_5000": 0.8628667964807136,
+      "new_stratified_15000": 0.8247505808667996,
+      "difference_percentage_points": -3.8116215613913984
+    },
+    "weighted_f1": {
+      "previous_balanced_5000": 0.8628667964807136,
+      "new_stratified_15000": 0.8393726820549617,
+      "difference_percentage_points": -2.349411442575189
+    },
+    "roc_auc": {
+      "previous_balanced_5000": 0.90265904,
+      "new_stratified_15000": 0.9001347224654264,
+      "difference_percentage_points": -0.2524317534573606
+    },
+    "false_free_rate": {
+      "previous_balanced_5000": 0.0372,
+      "new_stratified_15000": 0.03821790540540541,
+      "difference_percentage_points": 0.10179054054054101
+    },
+    "false_busy_rate": {
+      "previous_balanced_5000": 0.2344,
+      "new_stratified_15000": 0.22535074045206546,
+      "difference_percentage_points": -0.9049259547934535
+    }
+  },
+  "evaluation_time_seconds": 158.5092108999961,
+  "limitations": [
+    "Metrics are on a reproducible 15,000-image stratified sample, not the full 102,576-image Test Set.",
+    "The previous metric used a balanced 2,500-per-class sample; differences reflect both sample size and class prevalence.",
+    "Threshold was read from the saved configuration and was not tuned on Test Set results."
+  ]
+}

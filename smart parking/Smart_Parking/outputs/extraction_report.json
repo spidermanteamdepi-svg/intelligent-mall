@@ -1,0 +1,15 @@
+{
+  "annotations_total": 711856,
+  "crops_success": 711856,
+  "Busy": 335735,
+  "Free": 376121,
+  "annotation_rows": 711856,
+  "source_annotation_format": "COCO JSON",
+  "source_images_referenced_in_place": true,
+  "source_dataset": "C:\\Users\\alshy\\Downloads\\smart",
+  "class_mapping": {
+    "space-empty": "Free",
+    "space-occupied": "Busy"
+  },
+  "crop_policy": "xywh crop; floor left/top, rounded right/bottom, clamped to image bounds"
+}

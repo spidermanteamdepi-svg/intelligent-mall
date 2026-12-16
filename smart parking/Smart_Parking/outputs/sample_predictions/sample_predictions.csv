@@ -1,0 +1,13 @@
+﻿crop_path,actual,predicted,busy_probability,correct
+dataset/processed/Busy/2013-03-15_15_55_11_jpg.rf.5a87e199edd3c715cfed531360d087ed_ann163402.jpg,Busy,Busy,0.9172215461730957,True
+dataset/processed/Busy/2012-10-05_08_17_49_jpg.rf.3f46a4541ab7348c2a802a9d468028b6_ann109239.jpg,Busy,Busy,0.039970215409994125,True
+dataset/processed/Busy/2013-03-15_15_55_11_jpg.rf.5a87e199edd3c715cfed531360d087ed_ann163414.jpg,Busy,Busy,0.8471197485923767,True
+dataset/processed/Busy/2013-03-20_14_00_09_jpg.rf.ec2a576ae4149444988a72e8e48f19c2_ann89631.jpg,Busy,Busy,0.8617546558380127,True
+dataset/processed/Busy/2013-03-20_10_15_04_jpg.rf.cda4b8f22ac1731ae497d8c2c9dc5cfa_ann28348.jpg,Busy,Busy,0.1859596073627472,True
+dataset/processed/Busy/2013-03-15_15_00_10_jpg.rf.93e3f3d673e93061cbbd5d036c330f68_ann183592.jpg,Busy,Busy,0.7464945316314697,True
+dataset/processed/Busy/2012-09-28_15_06_22_jpg.rf.847cfe40cb058d1cca22177a70c8bf93_ann330044.jpg,Busy,Busy,0.02783953584730625,True
+dataset/processed/Busy/2013-03-20_11_15_06_jpg.rf.a1ebe9eaff37bc97625cad262110b1e9_ann35784.jpg,Busy,Busy,0.13546159863471985,True
+dataset/processed/Free/2012-11-11_15_04_09_jpg.rf.08bf8694c6d4b3ad27d7136c090d6c95_ann3156.jpg,Free,Free,0.003544912673532963,True
+dataset/processed/Free/2012-11-11_11_28_59_jpg.rf.b2f99987b50f468b503f22313da81e19_ann246715.jpg,Free,Free,0.0006437994888983667,True
+dataset/processed/Free/2012-09-28_06_55_59_jpg.rf.2d0cfef0afd4587fcce248f2f520f3e0_ann478407.jpg,Free,Free,0.0007412303821183741,True
+dataset/processed/Busy/2012-09-14_09_51_12_jpg.rf.9e6d5d739c39462fef261fb2708ed9eb_ann34256.jpg,Busy,Busy,0.15624289214611053,True

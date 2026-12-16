@@ -1,0 +1,200 @@
+{
+  "cnn": {
+    "validation_at_0.5": {
+      "threshold": 0.5,
+      "accuracy": 0.7892,
+      "precision_busy": 0.9781746031746031,
+      "recall_busy": 0.5916,
+      "f1_busy": 0.7372881355932204,
+      "false_free_count": 1021,
+      "false_free_rate_busy": 0.4084,
+      "false_busy_count": 33,
+      "false_busy_rate_free": 0.0132,
+      "confusion_matrix": [
+        [
+          2467,
+          33
+        ],
+        [
+          1021,
+          1479
+        ]
+      ],
+      "samples": 5000
+    },
+    "validation_at_selected_threshold": {
+      "threshold": 0.022839179262518883,
+      "accuracy": 0.9178,
+      "precision_busy": 0.8705214615111742,
+      "recall_busy": 0.9816,
+      "f1_busy": 0.9227298364354203,
+      "false_free_count": 46,
+      "false_free_rate_busy": 0.0184,
+      "false_busy_count": 365,
+      "false_busy_rate_free": 0.146,
+      "confusion_matrix": [
+        [
+          2135,
+          365
+        ],
+        [
+          46,
+          2454
+        ]
+      ],
+      "samples": 5000
+    },
+    "threshold_rationale": "Highest Busy F1 among validation thresholds with at least 98% Busy recall and 75% overall accuracy.",
+    "val_loss_min": 0.46067
+  },
+  "mobilenet_v2": {
+    "validation_at_0.5": {
+      "threshold": 0.5,
+      "accuracy": 0.5,
+      "precision_busy": 0.5,
+      "recall_busy": 1.0,
+      "f1_busy": 0.6666666666666666,
+      "false_free_count": 0,
+      "false_free_rate_busy": 0.0,
+      "false_busy_count": 2500,
+      "false_busy_rate_free": 1.0,
+      "confusion_matrix": [
+        [
+          0,
+          2500
+        ],
+        [
+          0,
+          2500
+        ]
+      ],
+      "samples": 5000
+    },
+    "validation_at_selected_threshold": {
+      "threshold": 0.05,
+      "accuracy": 0.5,
+      "precision_busy": 0.5,
+      "recall_busy": 1.0,
+      "f1_busy": 0.6666666666666666,
+      "false_free_count": 0,
+      "false_free_rate_busy": 0.0,
+      "false_busy_count": 2500,
+      "false_busy_rate_free": 1.0,
+      "confusion_matrix": [
+        [
+          0,
+          2500
+        ],
+        [
+          0,
+          2500
+        ]
+      ],
+      "samples": 5000
+    },
+    "threshold_rationale": "No threshold met both floors; selected maximum Busy F1, then accuracy, then Busy recall.",
+    "val_loss_min": 0.6931533217430115,
+    "initialization": "Random initialization; ImageNet weight download blocked by network policy"
+  },
+  "selected_model": "cnn",
+  "decision": "Selected by validation Busy F1, overall accuracy, Busy recall, False Free rate, and validation loss, avoiding an all-Busy trivial classifier; test set not used for selection.",
+  "models": {
+    "cnn": {
+      "validation_at_0.5": {
+        "threshold": 0.5,
+        "accuracy": 0.7892,
+        "precision_busy": 0.9781746031746031,
+        "recall_busy": 0.5916,
+        "f1_busy": 0.7372881355932204,
+        "false_free_count": 1021,
+        "false_free_rate_busy": 0.4084,
+        "false_busy_count": 33,
+        "false_busy_rate_free": 0.0132,
+        "confusion_matrix": [
+          [
+            2467,
+            33
+          ],
+          [
+            1021,
+            1479
+          ]
+        ],
+        "samples": 5000
+      },
+      "validation_at_selected_threshold": {
+        "threshold": 0.022839179262518883,
+        "accuracy": 0.9178,
+        "precision_busy": 0.8705214615111742,
+        "recall_busy": 0.9816,
+        "f1_busy": 0.9227298364354203,
+        "false_free_count": 46,
+        "false_free_rate_busy": 0.0184,
+        "false_busy_count": 365,
+        "false_busy_rate_free": 0.146,
+        "confusion_matrix": [
+          [
+            2135,
+            365
+          ],
+          [
+            46,
+            2454
+          ]
+        ],
+        "samples": 5000
+      },
+      "threshold_rationale": "Highest Busy F1 among validation thresholds with at least 98% Busy recall and 75% overall accuracy.",
+      "val_loss_min": 0.46067
+    },
+    "mobilenet_v2": {
+      "validation_at_0.5": {
+        "threshold": 0.5,
+        "accuracy": 0.5,
+        "precision_busy": 0.5,
+        "recall_busy": 1.0,
+        "f1_busy": 0.6666666666666666,
+        "false_free_count": 0,
+        "false_free_rate_busy": 0.0,
+        "false_busy_count": 2500,
+        "false_busy_rate_free": 1.0,
+        "confusion_matrix": [
+          [
+            0,
+            2500
+          ],
+          [
+            0,
+            2500
+          ]
+        ],
+        "samples": 5000
+      },
+      "validation_at_selected_threshold": {
+        "threshold": 0.05,
+        "accuracy": 0.5,
+        "precision_busy": 0.5,
+        "recall_busy": 1.0,
+        "f1_busy": 0.6666666666666666,
+        "false_free_count": 0,
+        "false_free_rate_busy": 0.0,
+        "false_busy_count": 2500,
+        "false_busy_rate_free": 1.0,
+        "confusion_matrix": [
+          [
+            0,
+            2500
+          ],
+          [
+            0,
+            2500
+          ]
+        ],
+        "samples": 5000
+      },
+      "threshold_rationale": "No threshold met both floors; selected maximum Busy F1, then accuracy, then Busy recall.",
+      "val_loss_min": 0.6931533217430115,
+      "initialization": "Random initialization; ImageNet weight download blocked by network policy"
+    }
+  }
+}
