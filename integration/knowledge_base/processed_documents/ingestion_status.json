@@ -1,0 +1,114 @@
+{
+  "updated_at": "2026-12-06T20:03:30Z",
+  "results": [
+    {
+      "source": "technical_documentation/PROJECT_INSPECTION.md",
+      "status": "indexed",
+      "chunks": 3,
+      "content_hash": "97239311c270fef7c80bb751dc84d519abf4fabe2cd3581c0abaa2b4de2338cd"
+    },
+    {
+      "source": "technical_documentation/DATABASE.md",
+      "status": "indexed",
+      "chunks": 3,
+      "content_hash": "68774ee47c149cf7d0531132beabd05b0f3f8aeb2285a191687b5c1adb2abbdd"
+    },
+    {
+      "source": "technical_documentation/AGENT.md",
+      "status": "indexed",
+      "chunks": 1,
+      "content_hash": "bf4834708624ce1c863ff1f47785074e04067cb5bf3682f8298aba2ce5d66773"
+    },
+    {
+      "source": "technical_documentation/README.md",
+      "status": "indexed",
+      "chunks": 4,
+      "content_hash": "7a0b08f8a911b90246c672f6579d6c26135b8230d0c5e38b3f4f95456b65de3b"
+    },
+    {
+      "source": "technical_documentation/README.command-center.md",
+      "status": "indexed",
+      "chunks": 4,
+      "content_hash": "e4b461bec806e23e27c075ad2af219df9f9ae20e39d55ffb42ef277f93e76db5"
+    },
+    {
+      "source": "technical_documentation/RUN_DEMO.md",
+      "status": "unchanged",
+      "chunks": 1
+    },
+    {
+      "source": "evaluation_reports/EVALUATION.md",
+      "status": "indexed",
+      "chunks": 2,
+      "content_hash": "bd7592150db69fe23811b8c38a99c065007f0c20a2594436b77b042b02710622"
+    },
+    {
+      "source": "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md",
+      "status": "indexed",
+      "chunks": 9,
+      "content_hash": "7c58656d1160edf70c5ae493b98b162fe239ffee5e5dc90257560ea017cf5bf6"
+    },
+    {
+      "source": "evaluation_reports/smart_parking_final_report.md",
+      "status": "unchanged",
+      "chunks": 7
+    },
+    {
+      "source": "evaluation_reports/smart_parking_v2_test_report.md",
+      "status": "unchanged",
+      "chunks": 1
+    },
+    {
+      "source": "evaluation_reports/smart_parking_v2_error_analysis.md",
+      "status": "unchanged",
+      "chunks": 3
+    },
+    {
+      "source": "evaluation_reports/crowd_evaluation_report.md",
+      "status": "unchanged",
+      "chunks": 6
+    },
+    {
+      "source": "evaluation_reports/recommendation_evaluation_report.md",
+      "status": "unchanged",
+      "chunks": 7
+    },
+    {
+      "source": "evaluation_reports/customer_sentiment_trainer_validation.md",
+      "status": "indexed",
+      "chunks": 1,
+      "content_hash": "6f5a0bfc998fc56836ad2819e44deda964a74f1e3ff97f447085055d682ce507"
+    },
+    {
+      "source": "model_documentation/smart_parking_readme.md",
+      "status": "unchanged",
+      "chunks": 6
+    },
+    {
+      "source": "model_documentation/crowd_readme.md",
+      "status": "unchanged",
+      "chunks": 6
+    },
+    {
+      "source": "model_documentation/recommendation_readme.md",
+      "status": "unchanged",
+      "chunks": 8
+    },
+    {
+      "source": "model_documentation/sales_prediction_readme.md",
+      "status": "unchanged",
+      "chunks": 10
+    },
+    {
+      "source": "model_documentation/waste_how_to_use.txt",
+      "status": "unchanged",
+      "chunks": 2
+    },
+    {
+      "source": "model_documentation/customer_sentiment_readme.md",
+      "status": "indexed",
+      "chunks": 3,
+      "content_hash": "067e27ba6019090c4705a23668bb644109c5b79841d34fdd421f2bc66cb1a611"
+    }
+  ]
+}

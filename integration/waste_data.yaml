@@ -1,0 +1,8 @@
+path: "C:\\Users\\alshy\\OneDrive\\Desktop\\intilegnt mall\\Waste_Detection\\Waste_Detection\\dataset"
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: Bio-degradable
+  1: Non-Biodegradable
+  2: E-Waste

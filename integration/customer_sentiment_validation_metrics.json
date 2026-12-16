@@ -1,0 +1,16 @@
+{
+  "model": "DistilBERT sequence classifier",
+  "checkpoint": "yelp_distilbert/checkpoint-17500",
+  "global_step": 17500,
+  "evaluation_status": "Trainer validation log only; not an independent test evaluation",
+  "dataset": "Yelp review sentiment task as named by the bundled project files; exact dataset provenance and split details are not documented",
+  "sample_count": null,
+  "metrics": {
+    "validation_accuracy": 0.9542894736842106,
+    "validation_precision": 0.9537402092204174,
+    "validation_recall": 0.9548947368421052,
+    "validation_f1": 0.9543171238460931
+  },
+  "evaluated_at": "Trainer evaluation logged at checkpoint step 17,500",
+  "limitations": "These are validation metrics from trainer_state.json, not held-out test results. The validation sample count and split construction are not recorded in the delivered files. The classifier has binary negative/positive labels; neutral is post-processing based on p_positive between configurable thresholds (default 0.4 to 0.6)."
+}

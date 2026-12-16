@@ -1,0 +1,352 @@
+{
+  "questions": 23,
+  "retrieval_questions": 22,
+  "database_routing_cases": 1,
+  "hit_rate_at_5": 1.0,
+  "results": [
+    {
+      "question": "How does the Smart Parking model classify a space?",
+      "expected_any_of": [
+        "model_documentation/smart_parking_readme.md"
+      ],
+      "retrieved": [
+        "model_documentation/smart_parking_readme.md",
+        "evaluation_reports/smart_parking_final_report.md",
+        "evaluation_reports/smart_parking_v2_test_report.md",
+        "evaluation_reports/EVALUATION.md",
+        "technical_documentation/PROJECT_INSPECTION.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "What are the limitations of Smart Parking V2?",
+      "expected_any_of": [
+        "evaluation_reports/smart_parking_v2_error_analysis.md",
+        "evaluation_reports/smart_parking_v2_test_report.md",
+        "evaluation_reports/smart_parking_final_report.md"
+      ],
+      "retrieved": [
+        "evaluation_reports/smart_parking_final_report.md",
+        "model_documentation/smart_parking_readme.md",
+        "evaluation_reports/smart_parking_v2_test_report.md",
+        "technical_documentation/PROJECT_INSPECTION.md",
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "إيه طريقة تقييم موديل Smart Parking؟",
+      "expected_any_of": [
+        "evaluation_reports/smart_parking_v2_test_report.md"
+      ],
+      "retrieved": [
+        "evaluation_reports/smart_parking_final_report.md",
+        "evaluation_reports/smart_parking_v2_test_report.md",
+        "model_documentation/smart_parking_readme.md",
+        "evaluation_reports/EVALUATION.md",
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "What dataset does the crowd model use?",
+      "expected_any_of": [
+        "model_documentation/crowd_readme.md"
+      ],
+      "retrieved": [
+        "evaluation_reports/EVALUATION.md",
+        "model_documentation/sales_prediction_readme.md",
+        "model_documentation/crowd_readme.md",
+        "evaluation_reports/smart_parking_final_report.md",
+        "technical_documentation/PROJECT_INSPECTION.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "هل موديل Crowd Prediction بيقيس زحمة المول مباشرة؟",
+      "expected_any_of": [
+        "evaluation_reports/EVALUATION.md"
+      ],
+      "retrieved": [
+        "model_documentation/crowd_readme.md",
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md",
+        "model_documentation/sales_prediction_readme.md",
+        "technical_documentation/README.md",
+        "evaluation_reports/EVALUATION.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "Explain the sales prediction model inputs and outputs.",
+      "expected_any_of": [
+        "model_documentation/sales_prediction_readme.md"
+      ],
+      "retrieved": [
+        "model_documentation/sales_prediction_readme.md",
+        "technical_documentation/PROJECT_INSPECTION.md",
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md",
+        "model_documentation/customer_sentiment_readme.md",
+        "evaluation_reports/smart_parking_final_report.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "إيه حدود موديل Sales Prediction والبيانات بتاعته؟",
+      "expected_any_of": [
+        "evaluation_reports/EVALUATION.md",
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md",
+        "model_documentation/sales_prediction_readme.md"
+      ],
+      "retrieved": [
+        "model_documentation/sales_prediction_readme.md",
+        "model_documentation/customer_sentiment_readme.md",
+        "technical_documentation/PROJECT_INSPECTION.md",
+        "technical_documentation/README.md",
+        "technical_documentation/README.command-center.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "How are recommendations generated and evaluated?",
+      "expected_any_of": [
+        "model_documentation/recommendation_readme.md"
+      ],
+      "retrieved": [
+        "model_documentation/recommendation_readme.md",
+        "evaluation_reports/EVALUATION.md",
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md",
+        "evaluation_reports/recommendation_evaluation_report.md",
+        "technical_documentation/PROJECT_INSPECTION.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "What is the reported recommendation evaluation?",
+      "expected_any_of": [
+        "evaluation_reports/recommendation_evaluation_report.md"
+      ],
+      "retrieved": [
+        "evaluation_reports/recommendation_evaluation_report.md",
+        "evaluation_reports/EVALUATION.md",
+        "model_documentation/recommendation_readme.md",
+        "evaluation_reports/crowd_evaluation_report.md",
+        "technical_documentation/PROJECT_INSPECTION.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "What does the waste model detect and what does it not measure?",
+      "expected_any_of": [
+        "model_documentation/waste_how_to_use.txt",
+        "evaluation_reports/EVALUATION.md",
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md"
+      ],
+      "retrieved": [
+        "evaluation_reports/EVALUATION.md",
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md",
+        "technical_documentation/PROJECT_INSPECTION.md",
+        "technical_documentation/README.command-center.md",
+        "technical_documentation/README.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "هل Waste Detection بيحسب نسبة امتلاء سلة القمامة؟",
+      "expected_any_of": [
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md"
+      ],
+      "retrieved": [
+        "evaluation_reports/EVALUATION.md",
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md",
+        "technical_documentation/PROJECT_INSPECTION.md",
+        "technical_documentation/DATABASE.md",
+        "technical_documentation/README.command-center.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "Which evaluation metrics are available for Fire and Smoke?",
+      "expected_any_of": [
+        "evaluation_reports/EVALUATION.md"
+      ],
+      "retrieved": [
+        "evaluation_reports/EVALUATION.md",
+        "technical_documentation/PROJECT_INSPECTION.md",
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md",
+        "model_documentation/waste_how_to_use.txt",
+        "evaluation_reports/crowd_evaluation_report.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "كيف يعمل التقييم ونتائجه في المشروع؟",
+      "expected_any_of": [
+        "evaluation_reports/EVALUATION.md"
+      ],
+      "retrieved": [
+        "evaluation_reports/crowd_evaluation_report.md",
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md",
+        "evaluation_reports/EVALUATION.md",
+        "evaluation_reports/recommendation_evaluation_report.md",
+        "technical_documentation/PROJECT_INSPECTION.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "Describe the backend database tables and their purpose.",
+      "expected_any_of": [
+        "technical_documentation/DATABASE.md"
+      ],
+      "retrieved": [
+        "technical_documentation/DATABASE.md",
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md",
+        "technical_documentation/README.command-center.md",
+        "technical_documentation/README.md",
+        "technical_documentation/AGENT.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "اشرح مكونات الـ API والـ Agent في المشروع",
+      "expected_any_of": [
+        "technical_documentation/AGENT.md"
+      ],
+      "retrieved": [
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md",
+        "technical_documentation/AGENT.md",
+        "technical_documentation/README.md",
+        "technical_documentation/README.command-center.md",
+        "model_documentation/customer_sentiment_readme.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "How do I run the existing project demo?",
+      "expected_any_of": [
+        "technical_documentation/RUN_DEMO.md"
+      ],
+      "retrieved": [
+        "technical_documentation/RUN_DEMO.md",
+        "technical_documentation/PROJECT_INSPECTION.md",
+        "technical_documentation/README.command-center.md",
+        "technical_documentation/README.md",
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "What are the overall limitations of this project?",
+      "expected_any_of": [
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md"
+      ],
+      "retrieved": [
+        "technical_documentation/PROJECT_INSPECTION.md",
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md",
+        "evaluation_reports/smart_parking_final_report.md",
+        "model_documentation/sales_prediction_readme.md",
+        "model_documentation/recommendation_readme.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "ما هي مصادر البيانات المستخدمة للموديلات الستة؟",
+      "expected_any_of": [
+        "technical_documentation/PROJECT_INSPECTION.md"
+      ],
+      "retrieved": [
+        "technical_documentation/PROJECT_INSPECTION.md",
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md",
+        "evaluation_reports/EVALUATION.md",
+        "technical_documentation/DATABASE.md",
+        "model_documentation/sales_prediction_readme.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "How does the project distinguish prediction runs from evaluations?",
+      "expected_any_of": [
+        "technical_documentation/DATABASE.md"
+      ],
+      "retrieved": [
+        "evaluation_reports/recommendation_evaluation_report.md",
+        "technical_documentation/DATABASE.md",
+        "evaluation_reports/EVALUATION.md",
+        "model_documentation/crowd_readme.md",
+        "model_documentation/sales_prediction_readme.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "Current actual live mall parking occupancy right now?",
+      "expected": null,
+      "route": "database_or_agent",
+      "retrieved": [],
+      "hit": true,
+      "status": "RAG_not_used_for_live_state"
+    },
+    {
+      "question": "What outputs does Customer Sentiment Analysis return, and how is neutral assigned?",
+      "expected_any_of": [
+        "model_documentation/customer_sentiment_readme.md"
+      ],
+      "retrieved": [
+        "model_documentation/customer_sentiment_readme.md",
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md",
+        "evaluation_reports/customer_sentiment_trainer_validation.md",
+        "technical_documentation/PROJECT_INSPECTION.md",
+        "evaluation_reports/EVALUATION.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "هل موديل Customer Sentiment اتدرب على neutral ولا بيحسبه من threshold؟",
+      "expected_any_of": [
+        "model_documentation/customer_sentiment_readme.md"
+      ],
+      "retrieved": [
+        "model_documentation/customer_sentiment_readme.md",
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md",
+        "evaluation_reports/customer_sentiment_trainer_validation.md",
+        "technical_documentation/PROJECT_INSPECTION.md",
+        "evaluation_reports/EVALUATION.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    },
+    {
+      "question": "What validation metrics were logged for the customer sentiment checkpoint?",
+      "expected_any_of": [
+        "evaluation_reports/customer_sentiment_trainer_validation.md"
+      ],
+      "retrieved": [
+        "evaluation_reports/customer_sentiment_trainer_validation.md",
+        "evaluation_reports/FINAL_IMPLEMENTATION_REPORT.md",
+        "evaluation_reports/EVALUATION.md",
+        "technical_documentation/PROJECT_INSPECTION.md",
+        "model_documentation/customer_sentiment_readme.md"
+      ],
+      "hit": true,
+      "status": "ok"
+    }
+  ]
+}

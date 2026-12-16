@@ -1,0 +1,6 @@
+{
+  "order_history": [[24852, 13176], [24852, 21137, 47209]],
+  "k": 10,
+  "n_discover": 2,
+  "note": "Instacart product IDs; replace with a mall catalog mapping for any real use."
+}
